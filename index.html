@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royale Realtors | Global Luxury Real Estate | Premium Properties Worldwide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: {
+                DEFAULT: '#C9A24D',
+                light: '#E5C27D',
+                dark: '#A6823B'
+              },
+              luxury: {
+                black: '#0C0C0C',
+                white: '#FAF9F6',
+                grey: '#6B6B6B'
+              }
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Inter', 'sans-serif']
+            },
+            keyframes: {
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-100%)' }
+              }
+            },
+            animation: {
+              marquee: 'marquee 60s linear infinite'
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FAF9F6;
+        color: #0C0C0C;
+        font-family: 'Inter', sans-serif;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+      }
+      .luxury-heading {
+        font-family: 'Playfair Display', serif;
+        letter-spacing: 0.05em;
+        font-weight: 400;
+        line-height: 1.2;
+      }
+      
+      /* Improved text contrast */
+      p, span, div {
+        color: inherit;
+      }
+      
+      /* Better link contrast */
+      a, button {
+        transition: all 0.3s ease;
+      }
+      
+      /* Image loading states */
+      img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+      }
+      .gold-underline::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background-color: #C9A24D;
+        transition: width 0.3s ease-in-out;
+      }
+      .gold-underline:hover::after {
+        width: 100%;
+      }
+      /* Custom scrollbar for luxury feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0C0C0C;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #C9A24D;
+        border-radius: 4px;
+      }
+      
+      /* Filter sidebar scrollbar */
+      .filter-sidebar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .filter-sidebar::-webkit-scrollbar-track {
+        background: #f5f5f5;
+      }
+      .filter-sidebar::-webkit-scrollbar-thumb {
+        background: #C9A24D;
+        border-radius: 3px;
+      }
+      
+      /* Select dropdown styling */
+      select {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23333'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 0.75rem center;
+        background-size: 1em 1em;
+        padding-right: 2.5rem;
+      }
+      
+      select:focus {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23C9A24D'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+      }
+      
+      /* Checkbox styling with shadows */
+      input[type="checkbox"] {
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.1);
+        transition: all 0.2s ease;
+      }
+      
+      input[type="checkbox"]:checked {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+      
+      input[type="checkbox"]:hover {
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25), 0 1px 3px rgba(0, 0, 0, 0.15);
+      }
+      
+      /* Smooth transitions for images */
+      .crossfade-img {
+        transition: opacity 3s ease-in-out;
+      }
+
+      /* Staggered text animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-in {
+        animation: fadeInUp 1s ease forwards;
+      }
+
+      .delay-300 { animation-delay: 0.3s; }
+      .delay-500 { animation-delay: 0.5s; }
+      .delay-700 { animation-delay: 0.7s; }
+      .delay-1000 { animation-delay: 1s; }
+
+      /* Testimonials Marquee Animation */
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      
+      .testimonials-scroll {
+        animation: marquee 60s linear infinite;
+      }
+      
+      .testimonials-scroll:hover {
+        animation-play-state: paused;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "Royale Realtors India - Luxury Real Estate",
+  "description": "A high-end, production-ready luxury real estate platform featuring advanced search, property comparison, and elegant design for the premium Indian market.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
